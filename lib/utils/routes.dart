@@ -4,4 +4,8 @@ class MyRoutes{
   
   static String HomeRoute ="/Home";
 
+  static String NewRoute = "/New";
+
+  static String SettingPage = "/Setting";
+
 }

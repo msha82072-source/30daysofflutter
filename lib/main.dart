@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_catalog/pages/login_page.dart';
+import 'package:flutter_catalog/pages/new_page.dart';
+import 'package:flutter_catalog/pages/setting_page.dart';
 import 'package:flutter_catalog/utils/routes.dart';
 
 import 'pages/home_page.dart';
@@ -25,8 +27,11 @@ void main(){
         // initialRoute: "/login",
         routes: {
           "/": (context) =>LoginPage(),
-          MyRoutes.HomeRoute: (context) =>HomePage(),
-          MyRoutes.LoginRoute: (context) =>LoginPage()
+         "/Home": (context) =>HomePage(),
+          "/login": (context) =>LoginPage(),
+          "/Menu": (context) =>NewPage(),
+          "/Setting":(context) =>SettingPage(),
+          
         },
      );
    }

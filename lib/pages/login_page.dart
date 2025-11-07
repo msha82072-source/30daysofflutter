@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_catalog/pages/home_page.dart';
 import 'package:flutter_catalog/utils/routes.dart';
 
 class LoginPage extends StatefulWidget {
@@ -17,12 +16,12 @@ class _LoginPageState extends State<LoginPage> {
   @override
   Widget build(BuildContext context) {
     return Material(
-      color: Colors.white,
+      color: const Color.fromARGB(255, 130, 158, 172),
       child: SingleChildScrollView(
         child: Column(
           children: [
             Image.asset(
-              'assets/images/login_image.png',fit:BoxFit.cover
+              'assets/images/Resturant_pic.jpg',fit:BoxFit.cover
               ),
               SizedBox(
                 height: 20.0,
@@ -39,7 +38,7 @@ class _LoginPageState extends State<LoginPage> {
                 height: 20.0,
               ),
               Padding(
-                padding: const EdgeInsets.all(16.0),
+                padding: const EdgeInsets.all(15.0),
                 child: Column(
                   children: [
                     TextFormField(
@@ -70,7 +69,7 @@ class _LoginPageState extends State<LoginPage> {
                     setState(() {
                       changedButton = true;
                     });
-                    await Future.delayed(Duration(seconds: 2));
+                    await Future.delayed(Duration(seconds: 4));
                     Navigator.pushNamed(context, MyRoutes.HomeRoute);
 
                   },
