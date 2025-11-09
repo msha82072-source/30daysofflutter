@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_catalog/widgets/drawer.dart';
 
 
 class HomePage extends StatelessWidget {
@@ -35,46 +36,7 @@ class HomePage extends StatelessWidget {
           
         ),
       ),
-      drawer: Drawer(
-      child: ListView(
-        padding: EdgeInsets.zero,
-        children: [
-          DrawerHeader(
-            decoration: BoxDecoration(color: Colors.deepOrangeAccent),
-            child: Center( 
-              child : Text("Home Page", 
-            style: TextStyle(color: Colors.white,
-             fontSize: 20),
-             ),
-            ),
-          ),
-          
-          ListTile(
-            leading: Icon(Icons.menu),
-            title: Text("Menu"),
-            onTap: () {
-              Navigator.pushNamed(context, '/Menu');
-            },
-          ),
-          ListTile(
-            leading: Icon(Icons.settings),
-            title: Text("Settings"),
-            onTap: () {
-              Navigator.pushNamed(context, '/Setting');
-            },
-          ),
-          
-          ListTile(
-            leading: Icon(Icons.arrow_back),
-            title: Text("Back To Login"),
-            onTap: () {
-              Navigator.pushNamed(context, '/');
-            },
-          )
-          
-        ],
-      ),
-    ),
+      drawer:MyDrawer(),
     );
   }
 }

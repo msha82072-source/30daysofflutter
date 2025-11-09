@@ -4,23 +4,31 @@ class SettingPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
+    return Scaffold( 
+      backgroundColor: Colors.amber[200],
       appBar: AppBar(
+      
         title: Center(
          child: Text("Setting",
-         style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold,color: Colors.amber),
+         
+         style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold,
+         color: Colors.black
          ),
+         ), 
         ),
+       
       ),
       body: Center(
         child: Container(
-          child: Column(
-            children: [
-              Text("Welcome to setting")
-            ],
+          child:  Center(
+                child: Text(
+                  "Welcome To Setting",
+                  style: TextStyle(fontSize: 20,fontWeight: FontWeight.bold),
+                ),
+              ),
           ),
         ),
-      ),
+      
     );
   }
 }

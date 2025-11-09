@@ -20,11 +20,11 @@ void main(){
         theme: ThemeData(
           primarySwatch: Colors.deepPurple,
         ),
-        // debugShowCheckedModeBanner: false,
+        debugShowCheckedModeBanner: false,
         darkTheme: ThemeData(
           brightness: Brightness.dark,
         ),
-        // initialRoute: "/login",
+        // initialRoute: "/Setting",
         routes: {
           "/": (context) =>LoginPage(),
          "/Home": (context) =>HomePage(),
