@@ -9,9 +9,9 @@ class HomePage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: Colors.deepOrange,
+       
         title: Center(
-          child: Text("Resturant App",
+          child: Text("Catolog App",
           style: TextStyle(
             fontSize: 20,
             fontWeight: FontWeight.bold,
@@ -26,7 +26,7 @@ class HomePage extends StatelessWidget {
       body: Center(
         child: Container(
           child: Text(
-            "Welcome To My Resturant App",
+            "Welcome To My Catolog App",
             style: TextStyle(
               color: Colors.black,
               fontSize:20,

@@ -3,6 +3,8 @@ import 'package:flutter_catalog/pages/login_page.dart';
 import 'package:flutter_catalog/pages/new_page.dart';
 import 'package:flutter_catalog/pages/setting_page.dart';
 import 'package:flutter_catalog/utils/routes.dart';
+import 'package:flutter_catalog/widgets/theme.dart';
+
 
 import 'pages/home_page.dart';
 
@@ -17,14 +19,12 @@ void main(){
     
     return MaterialApp(
         themeMode: ThemeMode.light,
-        theme: ThemeData(
-          primarySwatch: Colors.deepPurple,
-        ),
+        theme: MyTheme.lightTheme(context),
+        darkTheme: MyTheme.DarkTheme(context),
+        
         debugShowCheckedModeBanner: false,
-        darkTheme: ThemeData(
-          brightness: Brightness.dark,
-        ),
-        // initialRoute: "/Setting",
+       
+        initialRoute: "/Homepage",
         routes: {
           "/": (context) =>LoginPage(),
          "/Home": (context) =>HomePage(),

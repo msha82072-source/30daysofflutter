@@ -34,14 +34,14 @@ class _LoginPageState extends State<LoginPage> {
   @override
   Widget build(BuildContext context) {
     return Material(
-      color: const Color.fromARGB(255, 130, 158, 172),
+      color: const Color.fromARGB(255, 238, 235, 235),
       child: SingleChildScrollView(
         child: Form(
           key: _formKey,
           child: Column(
             children: [
               Image.asset(
-                'assets/images/Resturant_pic.jpg',fit:BoxFit.cover
+                'assets/images/login_image.png',fit:BoxFit.cover
                 ),
                 SizedBox(
                   height: 20.0,
@@ -63,6 +63,7 @@ class _LoginPageState extends State<LoginPage> {
                     children: [
                       TextFormField(
                     decoration: InputDecoration(
+                      prefixIcon: const Icon(Icons.person_2),
                       hintText: "Enter username",
                       labelText: "Username",
                     ),
@@ -82,6 +83,7 @@ class _LoginPageState extends State<LoginPage> {
                       TextFormField(
                     obscureText: true,
                     decoration: InputDecoration(
+                      prefixIcon: const Icon(Icons.lock),
                       hintText: "Enter password",
                       labelText: "Password",
                     ),
