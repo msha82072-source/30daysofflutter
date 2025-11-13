@@ -9,7 +9,7 @@ class MyDrawer extends StatelessWidget {
     return Drawer(
       
       child: Container(
-        color: Colors.deepOrange,
+        color: Colors.deepPurple,
         child: ListView(
           padding: EdgeInsets.zero,
           children: [
@@ -17,10 +17,11 @@ class MyDrawer extends StatelessWidget {
             padding: EdgeInsets.zero,
             child: UserAccountsDrawerHeader(
                 margin: EdgeInsets.zero,
-                decoration: BoxDecoration(color: Colors.deepOrange),
+                decoration: BoxDecoration(color: Colors.deepPurple),
                 accountName: Text("Shahbaz Farooqui"), 
                 accountEmail: Text("msha34355@gmail.com"),
                 currentAccountPicture: CircleAvatar(
+                  
                   backgroundImage: NetworkImage(imageUrl),
                 ),
              ),

@@ -4,9 +4,9 @@
       "id": 1,
       "name": "iPhone 12 Pro",
       "desc": "12th generation",
-      "price": 220899,
+      "price": 999,
       "color": "#FFFFFF",
-      "image": "https://vivomobilepriceinpakistan.com/apple-iphone-12pro-price-in-pakistan/"
+      "image": "https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/iphone-12-pro-max-blue-hero"
     },
     {
       "id": 2,
@@ -14,7 +14,7 @@
       "desc": "13th generation",
       "price": 190999,
       "color": "#000000",
-      "image": "https://propakistani.pk/price/iphone-13/"
+      "image": "https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/iphone-13-blue-hero"  
     },
     {
       "id": 3,
@@ -22,7 +22,7 @@
       "desc": "14th generation",
       "price": 187499,
       "color": "#3A5FCD",
-      "image": "https://priceoye.pk/mobiles/apple/apple-iphone-14?srsltid=turn0search2"
+      "image": "https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/iphone-14-blue-hero" 
     },
     {
       "id": 4,
@@ -30,7 +30,7 @@
       "desc": "15th generation",
       "price": 258999,
       "color": "#222222",
-      "image": "https://priceoye.pk/mobiles/apple/apple-iphone-15-series?srsltid=turn0search21"
+      "image": "https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/iphone-15-blue-hero" 
     },
     {
       "id": 5,
@@ -38,7 +38,7 @@
       "desc": "16th generation",
       "price": 333999,
       "color": "#654321",
-      "image": "https://priceoye.pk/mobiles/apple/apple-iphone-16?srsltid=turn0search34"
+      "image": "https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/iphone-16-blue-hero"  
     },
     {
       "id": 6,
@@ -46,7 +46,7 @@
       "desc": "16th generation Pro",
       "price": 366999,
       "color": "#008080",
-      "image": "https://priceoye.pk/mobiles/apple/apple-iphone-16-pro?srsltid=turn0search10"
+      "image": "https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/iphone-16-pro-blue-hero"  
     }
   ]
 }
