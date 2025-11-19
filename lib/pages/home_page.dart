@@ -1,15 +1,45 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'dart:convert';
 import 'package:flutter_catalog/json/model/catalog.dart';
 import 'package:flutter_catalog/widgets/Item_widget.dart';
 import 'package:flutter_catalog/widgets/drawer.dart';
+import 'package:flutter/services.dart';
 // day 11 we learn about context , constraints
 
-class HomePage extends StatelessWidget {
+class HomePage extends StatefulWidget {
 
 
   @override
+  State<HomePage> createState() => _HomePageState();
+}
+
+class _HomePageState extends State<HomePage> {
+ @override
+  void initState() {
+    // TODO: implement initState
+    super.initState();
+    LoadData();
+  }
+  LoadData()async{
+    await Future.delayed(Duration(seconds: 2));
+   final catalogjson = await rootBundle.loadString("assets/files/catalog.json");
+   final decodedData =jsonDecode(catalogjson);
+   var productsData =decodedData["products"];
+
+   CatalogModel.items = List.from(productsData)
+   .map<Item>((item) =>Item.fromMap(item))
+   .toList();
+   setState(() {
+     
+   });
+   
+    
+  }
+
+  @override
   Widget build(BuildContext context) {
-    final dummylist = List.generate(50, (index) => CatalogModel.products[0]);
+    
     return Scaffold(
       appBar: AppBar(
        
@@ -24,16 +54,22 @@ class HomePage extends StatelessWidget {
         ),
       ),
       body: Padding(
-        padding: const EdgeInsets.all(20.0),
-        child: ListView.builder(
-          itemCount: dummylist.length,
-          itemBuilder: (context, index) {
-            final product = dummylist[index];
-            return ItemWidget(
-        item: dummylist[index]);
-          },
-        ),
+        padding: const EdgeInsets.all(16.0),
+        child: (CatalogModel.items != null && CatalogModel.items.isNotEmpty) ? ListView.builder(
+        itemBuilder: (context,index){
+          return ItemWidget(
+            item:CatalogModel.items[index],
+          );
+        
+        },
+        itemCount:CatalogModel.items.length
+        ): 
+        Center(
+          child: CircularProgressIndicator(),
+        )
       ),
+      
+     
       drawer:MyDrawer(),
     );
   }

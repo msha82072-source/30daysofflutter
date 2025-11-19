@@ -1,39 +1,28 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_catalog/json/model/catalog.dart';
 
-
 class ItemWidget extends StatelessWidget {
-   final Item item;
+  final Item item;
 
-  const ItemWidget({
-    Key? key,
-    required this.item,
-  })
-   : assert(item != null),
-   super(key: key);
-
-  @override
+  const ItemWidget({super.key, required this.item});
   Widget build(BuildContext context) {
     return Card(
-      color: const Color.fromARGB(255, 167, 227, 182),
-      shape: StadiumBorder(),
       child: ListTile(
         onTap: () {
-          print("${item.name}pressed");
+          print("${item.name} pressed");
         },
-       leading: Image.network(item.image), 
-       title: Text(item.name),
-       subtitle: Text(item.desc),
-       trailing: Text(
-        "\$${item.price}",
-        style: TextStyle(
-          color: Colors.deepPurple,
-          fontWeight: FontWeight.bold,
-      
-        ),),
-       
+        hoverColor: Colors.purpleAccent,
+        leading: Image.network(item.image),
+        title: Text(item.name),
+        subtitle: Text(item.desc),
+        trailing: Text(
+          "\$${item.price}",
+          textScaleFactor: 1.5,
+          style: TextStyle(
+            color:Colors.purpleAccent,
+            fontWeight: FontWeight.bold,
+          ),),
       ),
     );
-    
   }
 }
