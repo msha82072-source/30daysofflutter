@@ -1,6 +1,5 @@
 import 'dart:convert';
 
-
 class CatalogModel{
 static  List<Item> items = [
   Item(
@@ -34,6 +33,7 @@ class Item {
     required this.image,
   });
    
+
 
   Item copyWith({
     int? id,
@@ -107,7 +107,3 @@ class Item {
       image.hashCode;
   }
 }
-
-
-
-

@@ -8,29 +8,69 @@
       "color": "#FFFFFF",
       "image": "https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/iphone-12-pro-blue-hero?wid=940&hei=1112&fmt=png-alpha&.v=1604020613000"
     },
+
     {
       "id": 2,
       "name": "iPhone 13",
       "desc": "13th generation",
-      "price": 799,  
+      "price": 180000,
       "color": "#000000",
       "image": "https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/iphone-13-blue-select-2021?wid=940&hei=1112&fmt=png-alpha&.v=1645572315910"
     },
+
     {
       "id": 3,
       "name": "iPhone 14",
       "desc": "14th generation",
-      "price": 799,
+      "price": 220000,
       "color": "#3A5FCD",
       "image": "https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/iphone-14-blue-select-202209?wid=940&hei=1112&fmt=png-alpha&.v=1661955513619"
     },
+    
     {
       "id": 4,
       "name": "iPhone 15",
       "desc": "15th generation",
-      "price": 899,
+      "price": 260000,
       "color": "#222222",
       "image": "https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/iphone-15-blue-select-202309?wid=940&hei=1112&fmt=png-alpha&.v=1693080351831"
+    },
+
+    {
+      "id": 5,
+      "name": "MacBook Air M1",
+      "desc": "Apple M1 chip",
+      "price": 235000,
+      "color": "#C0C0C0",
+      "image": "https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/macbook-air-silver-select-202011?wid=904&hei=840&fmt=png-alpha&.v=1604278672000"
+    },
+
+    {
+      "id": 6,
+      "name": "MacBook Air M2",
+      "desc": "Apple M2 chip",
+      "price": 280000,
+      "color": "#000000",
+      "image": "https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/macbook-air-midnight-select-20220606?wid=904&hei=840&fmt=png-alpha&.v=1654120099279"
+    },
+   
+    {
+      "id": 8,
+      "name": "AirPods 2nd Gen",
+      "desc": "Wireless earbuds",
+      "price": 32000,
+      "color": "#FFFFFF",
+      "image": "https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/MME73?wid=400&hei=400&fmt=png-alpha&.v=1632861342000"
+    },
+
+    {
+      "id": 9,
+      "name": "AirPods Pro 2",
+      "desc": "Active Noise Cancellation",
+      "price": 73000,
+      "color": "#FFFFFF",
+      "image": "https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/MQD83?wid=400&hei=400&fmt=png-alpha&.v=1665693158485"
     }
+
   ]
 }

@@ -8,6 +8,8 @@ class MyRoutes{
 
   static String SettingPage = "/Setting";
 
+  static String homeDetailsRoute ="/detail";
+
   
 
 }
