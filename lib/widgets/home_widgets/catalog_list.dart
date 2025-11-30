@@ -79,7 +79,7 @@ class CatalogItem extends StatelessWidget {
                               horizontal: 20, vertical: 12),
                         ),
                         onPressed: () {},
-                        child: "Buy".text.bold.color(Colors.white).make(),
+                        child: "Add To Cart".text.bold.color(Colors.white).make(),
                       ),
                     ),
                   ],

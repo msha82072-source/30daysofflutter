@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_catalog/utils/routes.dart';
 import 'package:flutter_catalog/widgets/theme.dart';
 import 'package:velocity_x/velocity_x.dart';
 
@@ -14,8 +15,8 @@ class HomeDetailsPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(),
-      backgroundColor: MyTheme.creamcolor,
+      appBar: AppBar(
+      backgroundColor: Colors.transparent),
       bottomNavigationBar: Container(
                      color: Colors.white,
                     child: Row(
@@ -34,9 +35,9 @@ class HomeDetailsPage extends StatelessWidget {
                             padding: EdgeInsets.symmetric(
                                 horizontal: 20, vertical: 12),
                           ),
-                          onPressed: () {},
-                          child: "Buy".text.bold.color(Colors.white).make(),
-                        ).wh(100, 50),
+                          onPressed: () {Navigator.pushNamed(context, MyRoutes.SettingPage);},
+                          child: "Add To Cart".text.bold.color(Colors.white).make(),
+                        ).wh(130, 50),
                       ),
                     ],
                   ).p32(),
@@ -55,7 +56,7 @@ class HomeDetailsPage extends StatelessWidget {
               Hero(
                 tag: Key(catalog.id.toString()),
                 child: Image.network(catalog.image),
-              ).h64(context),
+              ).h48(context),
 
               VxArc(
                   height: 30.0,
@@ -72,6 +73,10 @@ class HomeDetailsPage extends StatelessWidget {
                          catalog.name.text.bold.xl4.color(MyTheme.darkblueishColor).make(),
                          catalog.desc.text.xl.textStyle(context.captionStyle).make(),
                          10.heightBox,
+                         " dolor aliquyam sadipscing justo labore ut accusam. Ipsum invidunt labore clita sed sed, erat sadipscing est et ea ea est, sanctus est amet sit."
+                         .text
+                         .textStyle(context.captionStyle)
+                         .make().p16()
 
                       ],
                      ).p64()

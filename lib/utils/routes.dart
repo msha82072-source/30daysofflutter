@@ -10,6 +10,8 @@ class MyRoutes{
 
   static String homeDetailsRoute ="/detail";
 
+  static String CartRoute ="/cart";
+
   
 
 }
